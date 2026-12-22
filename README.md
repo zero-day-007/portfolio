@@ -169,8 +169,6 @@ Case studies of software I designed, shipped and run. The product code is privat
 
 ![Home, transactions and monthly report](images/masrofati.png)
 
-![Budget, insights, trend and data controls](images/masrofati-insights.png)
-
 ![Dark mode](images/masrofati-dark.png)
 
 *The real app reading invented messages. Sample data.*
