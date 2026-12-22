@@ -12,7 +12,11 @@ Case studies of software I designed, shipped and run. The product code is privat
 
 ![Qahwetna floor view with tables, takeaway and delivery orders](images/qahwetna.png)
 
-*The interface is in Arabic, for cafes in Egypt. Sample data.*
+![Order screen: menu, bill and payment](images/qahwetna-order.png)
+
+![Sales reports](images/qahwetna-reports.png)
+
+*Labels are translated to English for these pictures. The app itself is in Arabic, for cafes in Egypt. Sample data.*
 
 **Problem.** Some cafes have a Windows PC. Others only have a phone or a tablet. Both need the same orders, shifts and reports.
 
@@ -57,6 +61,8 @@ Case studies of software I designed, shipped and run. The product code is privat
 **Voice and chat assistant with automatic fallback**
 
 ![Dan control room overview](images/dan.png)
+
+![Scheduled routines](images/dan-routines.png)
 
 *The control room. All values are sample data.*
 
@@ -140,6 +146,8 @@ Case studies of software I designed, shipped and run. The product code is privat
 
 ![Follow-up engine draft review](images/follow-up-engine.png)
 
+![Lead inbox](images/follow-up-leads.png)
+
 *Sample companies and drafts.*
 
 **Problem.** Automated follow-ups are risky when a draft can invent a claim or attach the wrong report.
@@ -158,6 +166,14 @@ Case studies of software I designed, shipped and run. The product code is privat
 ## Masrofati
 
 **Turns bank SMS into balances and budgets**
+
+![Home, transactions and monthly report](images/masrofati.png)
+
+![Budget, insights, trend and data controls](images/masrofati-insights.png)
+
+![Dark mode](images/masrofati-dark.png)
+
+*The real app reading invented messages. Sample data.*
 
 **Problem.** Many bank and wallet transactions arrive only as text messages.
 
