@@ -16,7 +16,7 @@ Case studies of software I designed, shipped and run. The product code is privat
 
 ![Sales reports](images/qahwetna-reports.png)
 
-*Labels are translated to English for these pictures. The app itself is in Arabic, for cafes in Egypt. Sample data.*
+*Labels are translated to English for these pictures. The app itself is Arabic first. Sample data.*
 
 **Problem.** Some cafes have a Windows PC. Others only have a phone or a tablet. Both need the same orders, shifts and reports.
 
